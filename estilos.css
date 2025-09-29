@@ -1,0 +1,1428 @@
+html, body {
+
+  height: 1300vh;
+
+  margin: 0;
+
+  padding: 0;
+
+  background: linear-gradient(to top,#00010e,#080074,#0014c4,#001aff,#00a0cc);
+
+  color: white;
+
+  font-family: sans-serif;
+
+  scroll-behavior: smooth;
+
+  overflow-x: hidden;
+
+  cursor: url('imagenes/espatula.png'), auto;
+}
+
+
+
+@font-face {
+
+  font-family: 'Harvest-Season';
+
+  src: url('fuentes/HarvestSeason.woff2') format('woff2'),
+
+    url('fuentes/HarvestSeason.woff') format('woff'),
+
+    url('fuentes/HarvestSeason.otf') format('opentype');
+
+  font-weight: normal;
+
+  font-style: normal;
+
+}
+
+
+
+@font-face {
+
+ font-family:'Spongebob';
+
+ src: url('fuentes/Spongebob.ttf') format('truetype');
+
+ font-weight: normal;
+
+ font-style: normal;
+
+}
+
+@font-face {
+
+  font-family: 'AlteHaas';
+
+  src: url('fuentes/AlteRegular.ttf') format('truetype');
+
+  font-weight: normal;
+
+  font-style: normal;
+} 
+
+@font-face {
+
+  font-family: 'AlteHaasBold';
+
+  src: url('fuentes/AlteBold.ttf') format('truetype');
+
+  font-weight: normal;
+
+  font-style: normal;
+} 
+
+#curso {
+  display: inline-block;
+  padding: 5px 10px;
+
+  color:#ffffff;
+
+  font-size: 45px;
+
+  font-family: 'Harvest-Season', cursive, sans-serif;
+
+  transition: color 0.3s ease, transform 0.3s ease;
+
+  text-align: left
+}
+
+#curso:hover {
+  color: springgreen;
+  transform: scale(1.04);
+}
+
+#fnd-ind {
+
+  position: absolute;
+
+  filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+
+  left: 50%;
+  transform: translateX(-50%);
+  top: 120px;
+
+  z-index: 1;
+}
+
+#autobus {
+  position: absolute;
+  left: 47%;
+  transform: translateX(-53%) scaleX(-1);
+  top: 300px;
+  cursor: url('imagenes/cangreburger.png'), auto;
+  clip-path: circle(38% at 40% 60%);
+  z-index: 51;
+  transition: filter 0.3s ease;
+}
+
+#autobus:hover {
+  filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.5));
+}
+
+#texto-ind {
+
+ position: absolute;
+
+ left: 50.5%;
+ transform: translateX(-49.5%);
+ top: 160px;
+
+ color: #0014c4;
+
+ font-size: 50px;
+
+ font-family: 'Spongebob';
+
+ z-index: 2;
+
+}
+
+#cartel1 {
+  position: absolute;
+  left: -0.2vw;
+  top: 120px;
+}
+
+#cartel2 {
+  position: absolute;
+  left: 65.5vw;
+  top: 120px;
+}
+
+#tit-cumple1 {
+  position: absolute;
+  left: 4.15vw;
+  top: 170px;
+  font-family: 'Harvest-Season';
+  color: rgba(255, 255, 255);
+  font-size: 1.83vw;
+  color: aquamarine;
+}
+
+#tit-cumple2 {
+  position: absolute;
+  left: 69.8vw;
+  top: 170px; 
+  font-family: 'Harvest-Season';
+  color: rgba(255, 255, 255);
+  width: 360px;
+  font-size: 1.83vw;
+  color: aquamarine;
+}
+
+#cartel-oculto {
+  display: none;
+  z-index: 50;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+.texto-profundidad {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 5px;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    z-index: 100;
+    pointer-events: none;
+}
+
+/* Todo lo relacionado a los meses */
+
+#enero {
+  position: absolute;
+  left: 5vw;
+  top: 17.5vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#febrero {
+  position: absolute;
+  left: 12.3vw;
+  top: 19.5vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#marzo {
+  position: absolute;
+  left: 21.5vw;
+  top: 17.5vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#abril {
+  position: absolute;
+  left: 5.5vw;
+  top: 22vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#mayo {
+  position: absolute;
+  left: 13vw;
+  top: 24vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#junio {
+  position: absolute;
+  left: 21.9vw;
+  top: 22vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#julio {
+  position: absolute;
+  left: 70.5vw;
+  top: 17.5vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#agosto {
+  position: absolute;
+  left: 86vw;
+  top: 17.5vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#septiembre {
+  position: absolute;
+  left: 75.5vw;
+  top: 19.5vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#octubre {
+  position: absolute;
+  left: 70.5vw;
+  top: 22vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#noviembre {
+  position: absolute;
+  left: 82vw;
+  top: 22vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#diciembre {
+  position: absolute;
+  left: 76.5vw;
+  top: 24.5vw;
+  font-family: 'Spongebob';
+  color: rgb(255, 255, 255);
+  font-size: 1.8vw;
+  cursor: url('imagenes/bobtonto.png'), auto;
+  transition: transform 0.3s ease, color 0.3s ease;;
+}
+
+#enero:hover, #febrero:hover, #marzo:hover, #abril:hover, #mayo:hover, #junio:hover, #julio:hover, #agosto:hover, #septiembre:hover, #octubre:hover, #noviembre:hover, #diciembre:hover {
+  color: #FFD700;
+  transform: scale(1.1);
+}
+
+.meses {
+    position: absolute;
+    max-width: 800px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    z-index: 50;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+#joacoac:hover, #nicoa:hover, #ramaa:hover, #valena:hover, #felia:hover, #orib:hover, #luquitasbr:hover, #franb:hover, #valenbp:hover, #sofids:hover, #jerod:hover, #abrild:hover, #joacod:hover, #luchofp:hover, #tizif:hover, #joacof:hover, #cataf:hover, #frangi:hover, #maragb:hover, #isak:hover, #nickyl:hover, #abrilpa:hover, #delfip:hover, #abrilpi:hover, #octarb:hover, #anges:hover, #santis:hover, #macasg:hover, #tinosa:hover, #lichot:hover, #martitl:hover, #pilit:hover, #julivp:hover, #abiy:hover, #santiz:hover {
+  color: #00ff99;
+  transform: scale(1.4);
+  filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.7))
+}
+
+#eneros {
+    top: 100vh;
+}
+
+#febreros {
+    top: 200vh;
+}
+
+#marzos {
+    top: 300vh;
+}
+
+#abrils { 
+    top: 400vh;
+}
+
+#mayos {
+    top: 500vh;
+}
+
+#junios {
+    top: 600vh;
+}
+
+#julios {
+    top: 700vh;
+}
+
+#agostos {
+    top: 800vh;
+}
+
+#septiembres {
+    top: 900vh;
+}
+
+#octubres {
+    top: 1000vh;
+}
+
+#noviembres {
+    top: 1100vh;
+}
+
+#diciembres {
+    top: 1200vh;
+}
+
+h2 {
+  font-family: 'Spongebob';
+  letter-spacing: 0.3vh;
+  font-size: 5vh;
+}
+
+/* Imágenes de los peces de cada uno. */
+
+#jerod {
+  position: absolute;
+  top: 35vh;
+  right: 70vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#cataf {
+  position: absolute;
+  top: 65vh;
+  left: 18vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#abrilpi {
+  position: absolute;
+  top: 15vh;
+  left: 66vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#joacoac {
+  position: absolute;
+  top: 27vh;
+  left: 82vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#arobasquet {
+  position: absolute;
+  top: 15vh;
+  left: 96vh;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#franb {
+  position: absolute;
+  top: 20vh;
+  right: 60vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#frangi {
+  position: absolute;
+  top: 60vh;
+  right: 24vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#julivp {
+  position: absolute;
+  top: 70vh;
+  left: 43vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#abiy {
+  position: absolute;
+  top: 22vh;
+  left: 35vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#tizif {
+  position: absolute;
+  top: 60vh;
+  right: 40vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#sofids {
+  position: absolute;
+  top: 65vh;
+  right: 75vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#nicoa {
+  position: absolute;
+  top: 25vh;
+  left: 59vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#octarb {
+  position: absolute;
+  top: 13vh;
+  right: 23vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#isak {
+  position: absolute;
+  top: 58vh;
+  left: 3vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#abrilpa {
+  position: absolute;
+  top: 70vh;
+  left: 69vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#macasg {
+  position: absolute;
+  top: 30vh;
+  right: 80vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#joacod {
+  position: absolute;
+  top: 40vh;
+  left: -10vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#luchofp {
+  position: absolute;
+  top: 40vh;
+  left: 21vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#santis {
+  position: absolute;
+  top: 25vh;
+  right: 57vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#felia {
+  position: absolute;
+  top: 54vh;
+  left: 71vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#nickyl {
+  position: absolute;
+  top: 27vh;
+  left: 24vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#abrild {
+  position: absolute;
+  top: 72vh;
+  right: 4vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#valena {
+  position: absolute;
+  top: 65vh;
+  right: 71vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#valenbp {
+  position: absolute;
+  top: 39vh;
+  right: -3vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#ramaa {
+  position: absolute;
+  top: 42vh;
+  left: 50vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#santiz {
+  position: absolute;
+  top: 65vh;
+  right: 43vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#martitl {
+  position: absolute;
+  top: 25vh;
+  right: 71vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#anges {
+  position: absolute;
+  top: 59vh;
+  right: 42vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#joacof {
+  position: absolute;
+  top: 24vh;
+  left: 38vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#luquitasbr {
+  position: absolute;
+  top: 68vh;
+  left: 74vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#lichot {
+  position: absolute;
+  top: 58vh;
+  left: 7vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#orib {
+  position: absolute;
+  top: 25vh;
+  right: 78vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#pilit {
+  position: absolute;
+  top: 68vh;
+  right: 3vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#delfip {
+  position: absolute;
+  top: 31vh;
+  left: 64vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#maragb {
+  position: absolute;
+  top: 30vh;
+  left: 44vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#tinosa {
+  position: absolute;
+  top: 52vh;
+  right: 51vh;
+  cursor: url('imagenes/redmedusas.webp'), auto;
+  font-family: 'AlteHaasBold';
+  font-size: 2.8vh;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* De acá para abajo, está todo lo relacionado a las burbujas. */
+
+.burbujas{
+
+  background-image: URL("https://i.pinimg.com/originals/f1/84/d3/f184d3610fdda6dca88302edb6acbb23.png");
+
+  background-size: cover;
+
+  background-repeat: no-repeat;
+
+}
+
+#burbuja01{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 10vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 15s;
+
+  animation-delay:4s;
+
+  animation-iteration-count: infinite;
+
+  visibility: hidden;
+
+}
+
+
+
+#burbuja02{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 10vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 10s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja03{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 15vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 20s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja04{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 20vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 13s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja05{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 25vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 8s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja06{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 30vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 25s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja07{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 35vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 18s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja08{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 40vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 12s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja09{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 45vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 14s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja10{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 50vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 19s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja11{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 55vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 15s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja12{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 60vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 10s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja13{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 65vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 20s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja14{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 70vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 13s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja15{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 75vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 8s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja16{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 80vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 25s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja17{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 85vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 18s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja18{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 90vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 12s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja19{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 95vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 14s;
+
+  animation-iteration-count: infinite;
+
+}
+
+
+
+#burbuja20{
+
+  width: 1.6vw;
+
+  height: 1.6vw;
+
+  left: 95vw;
+
+  animation-name: burbujeo;
+
+  animation-duration: 19s;
+
+  animation-iteration-count: infinite;
+
+}
+
+#burbuja21{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 32vh;
+  animation-name: burbujeo;
+  animation-duration: 23s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja22{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 88vh;
+  animation-name: burbujeo;
+  animation-duration: 21s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja23{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 5vh;
+  animation-name: burbujeo;
+  animation-duration: 24s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja24{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 67vh;
+  animation-name: burbujeo;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja25{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 15vh;
+  animation-name: burbujeo;
+  animation-duration: 22s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja26{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 79vh;
+  animation-name: burbujeo;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja27{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 28vh;
+  animation-name: burbujeo;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja28{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 8vh;
+  animation-name: burbujeo;
+  animation-duration: 23s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja29{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 45vh;
+  animation-name: burbujeo;
+  animation-duration: 21s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja30{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 90vh;
+  animation-name: burbujeo;
+  animation-duration: 24s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja31{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 18vh;
+  animation-name: burbujeo;
+  animation-duration: 22s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja32{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 70vh;
+  animation-name: burbujeo;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja33{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 1vh;
+  animation-name: burbujeo;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja34{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 55vh;
+  animation-name: burbujeo;
+  animation-duration: 23s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja35{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 82vh;
+  animation-name: burbujeo;
+  animation-duration: 21s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja36{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 10vh;
+  animation-name: burbujeo;
+  animation-duration: 24s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja37{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 60vh;
+  animation-name: burbujeo;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja38{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: -3vh;
+  animation-name: burbujeo;
+  animation-duration: 22s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja39{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 75vh;
+  animation-name: burbujeo;
+  animation-duration: 25s;
+  animation-iteration-count: infinite;
+}
+
+#burbuja40{
+  width: 1.6vw;
+  height: 1.6vw;
+  left: 20vh;
+  animation-name: burbujeo;
+  animation-duration: 23s;
+  animation-iteration-count: infinite;
+}
+
+ @keyframes burbujeo{
+
+  from {
+
+   position: absolute;
+
+   top: 1200vh;
+
+   visibility: visible;
+
+ }
+
+  to {
+
+   position: absolute;
+
+   top: -10vh;
+
+   visibility: visible;
+
+ }
+
+}
+
+@media (max-width: 768px) {
+  #curso {
+    font-size: 30px;
+    padding: 3px 7px;
+  }
+
+  #fnd-ind {
+    top: 80px;
+  }
+
+  #autobus {
+    top: 200px;
+    left: 50%;
+    transform: translateX(-50%) scaleX(-1);
+    clip-path: circle(35% at 40% 60%);
+  }
+
+  #texto-ind {
+    font-size: 30px;
+    top: 110px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  #cartel1 {
+    left: 2vw;
+    top: 80px;
+  }
+
+  #cartel2 {
+    left: 60vw;
+    top: 80px;
+  }
+
+  #tit-cumple1, #tit-cumple2 {
+    font-size: 20px;
+    left: auto;
+    top: 120px;
+  }
+
+  #enero, #febrero, #marzo, #abril, #mayo, #junio,
+  #julio, #agosto, #septiembre, #octubre, #noviembre, #diciembre {
+    font-size: 20px;
+    top: auto; 
+    left: auto;
+    position: relative;
+    margin: 5px auto;
+    cursor: url('imagenes/bobtonto.png'), auto;
+    display: block;
+    width: fit-content;
+    transition: none;
+  }
+
+  .meses {
+    position: relative;
+    max-width: 90%;
+    left: auto;
+    transform: none;
+    padding: 15px;
+  }
+
+  #jerod, #cataf, #abrilpi, #joacoac, #arobasquet,
+  #franb, #frangi, #julivp, #abiy, #tizif,
+  #sofids, #nicoa, #octarb, #isak, #abrilpa,
+  #macasg, #joacod, #luchofp, #santis, #felia,
+  #nickyl, #abrild, #valena, #valenbp, #ramaa,
+  #santiz, #martitl, #anges, #joacof, #luquitasbr,
+  #lichot, #orib, #pilit, #delfip, #maragb, #tinosa {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    font-size: 18px;
+    margin: 5px auto;
+    cursor: url('imagenes/redmedusas.webp'), auto;
+    display: block;
+    text-align: center;
+    transition: none;
+  }
+}
